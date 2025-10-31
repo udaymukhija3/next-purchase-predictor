@@ -1,0 +1,12 @@
+input_path: ./transactions.csv
+model_dir: ./models
+report_path: ./reports/at_risk_customers.csv
+
+random_state: 42
+backtest_folds: 3
+train_val_split_ratio: 0.8
+
+customer_col: CustomerID
+date_col: InvoiceDate
+amount_col: Amount
+
