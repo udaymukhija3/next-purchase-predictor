@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: next-purchase-predictor-api
+    env: python
+    region: oregon
+    buildCommand: "pip install -e ."
+    startCommand: "uvicorn src.next_purchase_predictor.api.app:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: PORT
+        value: 8000
+    healthCheckPath: /health

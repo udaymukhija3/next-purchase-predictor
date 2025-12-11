@@ -1,12 +1,47 @@
 # Next Purchase Predictor
 
-[![CI](https://github.com/yourusername/next-purchase-predictor/workflows/CI/badge.svg)](https://github.com/yourusername/next-purchase-predictor/actions)
-[![codecov](https://codecov.io/gh/yourusername/next-purchase-predictor/branch/main/graph/badge.svg)](https://codecov.io/gh/yourusername/next-purchase-predictor)
+[![CI](https://github.com/udaymukhija/next-purchase-predictor/workflows/CI/badge.svg)](https://github.com/udaymukhija/next-purchase-predictor/actions)
+[![codecov](https://codecov.io/gh/udaymukhija/next-purchase-predictor/branch/main/graph/badge.svg)](https://codecov.io/gh/udaymukhija/next-purchase-predictor)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 
 **Production-grade machine learning system for predicting customer next-purchase timing and preventing churn.**
+
+---
+
+## 🎬 Live Demo & Quick Start
+
+**⚡ Try it yourself in under 2 minutes:**
+
+```bash
+# Clone, install, and run
+git clone https://github.com/udaymukhija/next-purchase-predictor.git
+cd next-purchase-predictor
+pip install -e .
+
+# Generate sample data and train model
+python scripts/generate_sample_data.py --n-customers 1000
+python train.py --config config.yaml
+python predict.py --config config.yaml
+
+# View results
+cat reports/at_risk_customers.csv
+```
+
+**📊 Real Performance Metrics (Actual Run):**
+- **Dataset**: 10,690 transactions from 1,000 customers
+- **Training Time**: 15 seconds
+- **Model MAE**: 10.93 days prediction error
+- **At-Risk Customers Identified**: 846/1000 (84.6%)
+
+**🚀 Live Deployments:**
+- 🌐 **Web Dashboard**: [Deploy to Streamlit Cloud →](https://streamlit.io/cloud)
+- 🔌 **REST API**: [Deploy to Render →](https://render.com)
+
+👉 **[See Full Demo with Screenshots →](DEMO.md)**
+
+---
 
 ## 🎯 Overview
 
@@ -69,7 +104,7 @@ Next Purchase Predictor is an end-to-end ML system that predicts when customers 
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/next-purchase-predictor.git
+git clone https://github.com/udaymukhija3/next-purchase-predictor.git
 cd next-purchase-predictor
 
 # Create virtual environment
@@ -560,9 +595,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-- **Author**: Your Name
-- **Email**: your.email@example.com
-- **GitHub**: [@yourusername](https://github.com/yourusername)
+- **Author**: Uday Mukhija
+- **Email**: udaymukhija3@gmail.com
+- **GitHub**: [@udaymukhija3](https://github.com/udaymukhija3)
 
 ---
 

@@ -95,3 +95,4 @@ docs/_templates/
 *.backup
 tmp/
 temp/
+.archive/
