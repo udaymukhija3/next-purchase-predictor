@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "next-purchase-predictor"
-version = "1.0.0"
-description = "Production-grade ML system for predicting customer next purchase timing and churn prevention"
+version = "2.0.0"
+description = "Enterprise ML system for customer retention optimization through multi-objective predictive analytics"
 readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
 authors = [
-    {name = "Your Name", email = "your.email@example.com"}
+    {name = "Uday Mukhija", email = "udaymukhija3@gmail.com"}
 ]
 keywords = ["machine-learning", "churn-prediction", "customer-analytics", "ml-ops"]
 classifiers = [
@@ -29,6 +29,7 @@ dependencies = [
     "numpy>=1.24.0",
     "pandas>=2.0.0",
     "scikit-learn>=1.3.0",
+    "scipy>=1.11.0",
     "lightgbm>=4.0.0",
     "PyYAML>=6.0.0",
     "joblib>=1.3.0",
